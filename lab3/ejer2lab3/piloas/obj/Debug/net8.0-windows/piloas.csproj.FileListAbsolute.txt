@@ -1,0 +1,32 @@
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\bin\Debug\net8.0-windows\piloas.exe
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\bin\Debug\net8.0-windows\piloas.deps.json
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\bin\Debug\net8.0-windows\piloas.runtimeconfig.json
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\bin\Debug\net8.0-windows\piloas.dll
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\bin\Debug\net8.0-windows\piloas.pdb
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.Form1.resources
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.csproj.GenerateResource.cache
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.AssemblyInfoInputs.cache
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.AssemblyInfo.cs
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.csproj.CoreCompileInputs.cache
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.dll
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\refint\piloas.dll
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.pdb
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\piloas.genruntimeconfig.cache
+C:\Users\HP 18-07-25\Desktop\lab2\piloas\piloas\obj\Debug\net8.0-windows\ref\piloas.dll
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\bin\Debug\net8.0-windows\piloas.exe
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\bin\Debug\net8.0-windows\piloas.deps.json
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\bin\Debug\net8.0-windows\piloas.runtimeconfig.json
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\bin\Debug\net8.0-windows\piloas.dll
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\bin\Debug\net8.0-windows\piloas.pdb
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.Form1.resources
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.csproj.GenerateResource.cache
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.AssemblyInfoInputs.cache
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.AssemblyInfo.cs
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.csproj.CoreCompileInputs.cache
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.dll
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\refint\piloas.dll
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.pdb
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\piloas.genruntimeconfig.cache
+C:\Users\HP 18-07-25\Desktop\Diego LOpez\lab3\ejer2lab3\piloas\obj\Debug\net8.0-windows\ref\piloas.dll
